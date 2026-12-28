@@ -42,4 +42,4 @@ state, so the exact tool and artifact hashes are the reproducible identity.
 SDK source metadata: revision `241eb762e106079f3ac362f879c7a86d737948af`,
 `worktree_dirty: true`. Inspection of the hand-authored positive fixtures and
 the complete host qualification are recorded in the
-[manifest admission log](../../../notebook/Development/2026-11-11%20Program%20Manifest%20Admission%20Log.md).
+[manifest admission log](https://github.com/exec-software/exec-anomalous/blob/bf6f6efb24af3ba1030d6426e3b54ba278bbeab0/notebook/Development/2026-11-11%20Program%20Manifest%20Admission%20Log.md).

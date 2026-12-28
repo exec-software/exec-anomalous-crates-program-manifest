@@ -2,7 +2,9 @@
 
 These three `.nil` files are complete, unmodified outputs of the isolated
 `codex/context-metadata-only` compiler branch. `provenance.json` records the
-source commit, binary SHA-256, exact commands and output identities. The build
+source commit, binary SHA-256, compiler arguments and output identities.
+Commands use local filenames relative to this directory. The original checkout
+paths are omitted. The build
 uses LLVM disabled; this qualifies textual NIL generation, not LLVM native or
 JIT routes. The installed Anomalous SDK is not replaced by this checkout.
 
